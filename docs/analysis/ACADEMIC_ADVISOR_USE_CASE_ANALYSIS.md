@@ -1014,7 +1014,7 @@ Required source and student context are validated only within paths that depend 
 | ADV-UC-02 | ADV-FR-02; ADV-FR-01; FR-07 |
 | ADV-UC-03 | ADV-FR-03; ADV-FR-01; ADV-FR-02; FR-01; FR-05; FR-07; SR-02; SR-03 |
 | ADV-UC-04 | ADV-FR-04; ADV-FR-01; ADV-FR-02; ADV-FR-03; FR-03; FR-04; SR-02; SR-03 |
-| ADV-UC-05 | ADV-FR-05; FR-02; FR-05; SR-01 |
+| ADV-UC-05 | ADV-FR-05; ADV-FR-01; FR-02; FR-05; SR-01 |
 | ADV-UC-06 | ADV-FR-06; ADV-FR-03; ADV-FR-04; ADV-FR-05; FR-02; FR-03; FR-04; FR-06 |
 | ADV-UC-07 | ADV-FR-07; ADV-FR-01; ADV-FR-03; ADV-FR-04; ADV-FR-05; FR-06 |
 
