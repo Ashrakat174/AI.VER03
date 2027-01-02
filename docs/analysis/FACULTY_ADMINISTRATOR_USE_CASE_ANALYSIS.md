@@ -768,7 +768,6 @@ Access authorized aggregate operational information for faculty-level oversight.
 
 ### Related functional requirements
 
-- FA-FR-07
 - SR-03
 - `USER_WORKFLOWS.md`, future administrative reporting
 - `PRODUCT_REQUIREMENTS.md`, deferred dashboards/reporting
@@ -896,9 +895,11 @@ Access authorized aggregate operational information for faculty-level oversight.
 | FA-UC-04 | FA-FR-04; FA-FR-01; SR-01 |
 | FA-UC-05 | FA-FR-05; FA-FR-01; FR-05; SR-01; SR-02 |
 | FA-UC-06 | FA-FR-06; FA-FR-01; FA-FR-04; FA-FR-05; SR-01; SR-02 |
-| FA-UC-07 | FA-FR-07; SR-03 |
+| FA-UC-07 | SR-01; SR-02 |
 
-FA-FR-01 to FA-FR-07 are prior-analysis identifiers. Their full descriptions are not independently stored in the inspected repository Markdown files. The matrix therefore uses the prior-analysis identifiers without claiming independent repository verification.
+FA-FR-01 to FA-FR-06 are documented in the standalone proposed Faculty Administrator Functional Requirements report. They remain pending review and university validation.
+
+FA-UC-07 is deferred and has no corresponding standalone FA-FR-07 definition in the current Functional Requirements report.
 
 ---
 

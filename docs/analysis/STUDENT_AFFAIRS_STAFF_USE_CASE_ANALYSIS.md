@@ -13,7 +13,7 @@ Evidence reviewed:
 - [PRODUCT_REQUIREMENTS.md](PRODUCT_REQUIREMENTS.md)
 - Previously analyzed Student Functional Requirements: STU-FR-01 to STU-FR-07
 - Previously analyzed Academic Advisor Functional Requirements: ADV-FR-01 to ADV-FR-07
-- Previously analyzed Student Affairs Staff requirements: STAFF-FR-01 to STAFF-FR-07
+- Proposed Student Affairs Staff Functional Requirements: STAFF-FR-01 to STAFF-FR-06, documented in `functional_requirements/STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md`
 
 ### Evidence labels
 
@@ -808,7 +808,6 @@ Potentially maintain or validate academic reference data used for record validat
 
 ### Related functional requirements
 
-- STAFF-FR-07
 - FA-FR-05
 - FA-FR-06
 - SR-01
@@ -912,9 +911,11 @@ Potentially maintain or validate academic reference data used for record validat
 | STAFF-UC-04 | STAFF-FR-04; STAFF-FR-02; SR-02; SR-03 |
 | STAFF-UC-05 | STAFF-FR-05; STAFF-FR-02; STAFF-FR-04; SR-02; SR-03 |
 | STAFF-UC-06 | STAFF-FR-06; STAFF-FR-02; STAFF-FR-05; SR-02; SR-03 |
-| STAFF-UC-07 | STAFF-FR-07; SR-01; SR-02 |
+| STAFF-UC-07 | SR-01; SR-02 |
 
-STAFF-FR-01 to STAFF-FR-07 are prior-analysis identifiers. They are not independently stored in the inspected repository Markdown files.
+STAFF-FR-01 to STAFF-FR-06 are documented in the standalone proposed Student Affairs Staff Functional Requirements report. They remain pending review and university validation.
+
+STAFF-UC-07 is deferred and has no corresponding standalone STAFF-FR-07 definition in the current Functional Requirements report.
 
 ---
 

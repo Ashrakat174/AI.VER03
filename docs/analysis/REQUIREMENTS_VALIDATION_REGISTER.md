@@ -115,20 +115,22 @@ The following identifiers and descriptions are directly located in `docs/analysi
 
 ### 3.2 Role-specific functional requirements
 
-The repository contains references to role-specific functional requirement identifiers. Separate role-specific Functional Requirements Analysis reports were also prepared during the project's earlier analysis work.
+Four standalone proposed Functional Requirements reports are available in the repository:
 
-Before treating these descriptions as unavailable, verify whether the four authoritative reports exist in the current repository and identify their exact paths:
+- `docs/analysis/functional_requirements/STUDENT_FUNCTIONAL_REQUIREMENTS.md`
+  - STU-FR-01 to STU-FR-07 (7 requirements).
+- `docs/analysis/functional_requirements/ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md`
+  - ADV-FR-01 to ADV-FR-07 (7 requirements).
+- `docs/analysis/functional_requirements/STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md`
+  - STAFF-FR-01 to STAFF-FR-06 (6 requirements).
+- `docs/analysis/functional_requirements/FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md`
+  - FA-FR-01 to FA-FR-06 (6 requirements).
 
-- Student Functional Requirements Analysis
-- Academic Advisor Functional Requirements Analysis
-- Student Affairs Staff Functional Requirements Analysis
-- Faculty Administrator Functional Requirements Analysis
+The four reports contain 26 defined role-specific functional requirements. Their descriptions and use-case mappings are available for individual validation.
 
-If the reports are available, use their exact requirement IDs, titles, and descriptions in this inventory.
+All 26 requirements remain proposed and pending review and university validation. Their presence in the repository does not constitute formal university approval.
 
-If a report is not available in the repository, retain its identifiers as unresolved traceability entries. Do not reconstruct full requirement descriptions from use-case references or previous summaries.
-
-The existence of a role-specific identifier in another document does not, by itself, establish its complete authoritative description.
+STAFF-FR-07 and FA-FR-07 are legacy identifiers associated with deferred use cases. They are not defined as current standalone functional requirements and must not be included in the count of the 26 defined requirements.
 
 ---
 
@@ -157,25 +159,66 @@ The existence of a role-specific identifier in another document does not, by its
 
 ### 4.2 Role-specific requirements
 
-Role-specific requirements must be traced to their authoritative Functional Requirements Analysis reports whenever those reports are available in the repository.
+The 26 defined role-specific Functional Requirements are documented in the four standalone proposed reports listed in Section 3.2.
 
-For each role-specific requirement:
+Each requirement must be recorded and validated individually using its exact identifier, title, description, and related use-case mappings.
 
-- Preserve its exact identifier and authoritative description.
-- Identify the related use cases supported by the evidence.
-- Record missing or incomplete mappings explicitly.
-- Do not infer a requirement description from a use-case reference alone.
-- Do not assert one-to-one mappings unless supported by the source documents.
+#### Individual Role-Specific Requirement Inventory
 
-Any identifier whose authoritative description cannot be located remains an unresolved traceability entry.
+Requirement ID	Requirement Title	Requirement Statement	Related Use Cases
+STU-FR-01	Establish Authorized Student and Academic Context	The system shall establish and verify the student's identity, account-to-record linkage, authorization, and applicable academic context before providing student-specific functions.	STU-UC-01, STU-UC-03, STU-UC-04, STU-UC-05, STU-UC-06
+STU-FR-02	Ask Academic Questions and Receive Source-Grounded Answers	The system shall allow students to ask academic questions in Arabic and receive answers grounded in approved academic sources.	STU-UC-02, STU-UC-03, STU-UC-07
+STU-FR-03	View Own Academic Record	The system shall allow a student to view their own verified and authorized academic record.	STU-UC-04, STU-UC-03, STU-UC-06
+STU-FR-04	Define Proposed Course Selection and Target Semester	The system shall allow a student to define a proposed course selection and target semester as inputs for academic eligibility and proposed-load evaluation.	STU-UC-05, STU-UC-06
+STU-FR-05	Evaluate Individual Course Eligibility and Proposed Semester Load	The system shall provide advisory evaluation of individual course eligibility and the overall proposed semester load using approved academic rules and validated student data.	STU-UC-06, STU-UC-07
+STU-FR-06	Explain Eligibility Guidance and Supporting Evidence	The system shall provide students with understandable explanations of existing eligibility and proposed-load results, supported by the evidence and rules used to produce those results.	STU-UC-07, STU-UC-03, STU-UC-06
+STU-FR-07	Direct Unresolved Issues to Existing University Procedures	The system shall identify unresolved academic questions or student-record issues and direct students to an existing, officially confirmed university procedure when available.	STU-UC-08, STU-UC-03, STU-UC-07, STU-UC-04
+ADV-FR-01	Establish Authorized Advisor Context	The system shall authenticate the Academic Advisor and establish the Advisor's approved authorization context before allowing access to protected student information or Advisor-specific functions.	ADV-UC-01, ADV-UC-02, ADV-UC-03, ADV-UC-04, ADV-UC-05, ADV-UC-07
+ADV-FR-02	View Assigned or Authorized Students	The system shall allow an authorized Academic Advisor to search for or access students within the Advisor's approved authorization scope.	ADV-UC-02, ADV-UC-03, ADV-UC-04, ADV-UC-05
+ADV-FR-03	Review an Authorized Student Academic Record	The system shall allow an authorized Academic Advisor to review the available academic record of a student within the Advisor's approved scope.	ADV-UC-03, ADV-UC-04, ADV-UC-06, ADV-UC-07
+ADV-FR-04	Review Existing Eligibility and Proposed-Load Results	The system shall allow an authorized Academic Advisor to retrieve and review existing deterministic course eligibility and proposed semester-load results for an authorized student.	ADV-UC-04, ADV-UC-06, ADV-UC-07
+ADV-FR-05	Access Academic Rules and Supporting Evidence	The system shall allow an Academic Advisor to access approved academic regulations, business rules, study-plan information, and supporting evidence relevant to the Advisor's permitted academic functions.	ADV-UC-04, ADV-UC-05, ADV-UC-06, ADV-UC-07
+ADV-FR-06	Provide Evidence-Based Academic Guidance	The system shall support the Academic Advisor in providing academic guidance based on approved academic evidence, authorized student information, and existing deterministic evaluation results when relevant.	ADV-UC-06
+ADV-FR-07	Review Issues Requiring Human Judgment	The system shall support the Academic Advisor in reviewing issues requiring human judgment only when an approved university procedure explicitly assigns the relevant review responsibility to the Advisor.	ADV-UC-07
+STAFF-FR-01	Establish Authorized Staff Context	The system shall authenticate Student Affairs Staff and establish the staff member's approved authorization context before allowing access to protected student information or Student Affairs functions.	STAFF-UC-01, STAFF-UC-02
+STAFF-FR-02	View an Authorized Student Academic Record	The system shall allow an authorized Student Affairs Staff member to retrieve and view available academic record information for a student within the staff member's approved authorization scope.	STAFF-UC-02, STAFF-UC-04, STAFF-UC-05, STAFF-UC-06
+STAFF-FR-03	Receive or Stage an Approved Academic Data Update	The system shall support authorized Student Affairs Staff in receiving or staging academic data updates from approved sources or through an approved university procedure.	STAFF-UC-03
+STAFF-FR-04	Validate Incoming or Existing Academic Record Data Quality	The system shall support authorized Student Affairs Staff in validating the technical completeness and consistency of incoming or existing academic record data against approved data definitions and validation criteria.	STAFF-UC-03, STAFF-UC-04, STAFF-UC-05
+STAFF-FR-05	Review a Specific Academic Data-Quality Issue	The system shall allow authorized Student Affairs Staff to review a specific academic data-quality issue identified during data validation or reported through an approved university procedure.	STAFF-UC-05, STAFF-UC-06
+STAFF-FR-06	Apply an Approved Academic Record Correction	The system shall allow an authorized Student Affairs Staff member to apply an academic record correction only when the correction has already received the required approval from the designated university authority and the staff member has the necessary application permission.	STAFF-UC-06
+FA-FR-01	Establish Authorized Faculty Administrator Context	The system shall authenticate the Faculty Administrator and establish the administrator's approved authorization context before allowing access to protected faculty-level administrative functions.	FA-UC-01, FA-UC-02, FA-UC-03, FA-UC-04, FA-UC-05, FA-UC-06
+FA-FR-02	Manage User Accounts and Role Assignments	The system shall support an authorized Faculty Administrator in managing user accounts and role assignments within the administrator's approved scope and according to the university's approved access-management policies.	FA-UC-02
+FA-FR-03	Maintain Academic Program and Cohort Context	The system shall support an authorized Faculty Administrator in maintaining approved academic program and cohort context information required by the platform.	FA-UC-03
+FA-FR-04	Manage Academic Regulation and Bylaw Versions	The system shall support an authorized Faculty Administrator in maintaining academic regulation and bylaw version records and their administrative lifecycle information according to approved university procedures.	FA-UC-04
+FA-FR-05	Manage Academic Reference Data	The system shall support an authorized Faculty Administrator in maintaining academic reference data required by the platform, subject to the approved ownership, validation, and academic approval procedures.	FA-UC-05
+FA-FR-06	Coordinate Approval and Publication of Academic Reference Updates	The system shall support an authorized Faculty Administrator in coordinating the administrative approval and publication workflow for academic regulation or reference-data updates, without automatically granting the administrator academic approval authority.	FA-UC-06
 
+Validation must preserve the following distinctions:
+
+- Student: STU-FR-01 to STU-FR-07 (7 requirements).
+- Academic Advisor: ADV-FR-01 to ADV-FR-07 (7 requirements).
+- Student Affairs Staff: STAFF-FR-01 to STAFF-FR-06 (6 requirements).
+- Faculty Administrator: FA-FR-01 to FA-FR-06 (6 requirements).
+
+For every requirement:
+
+- Preserve its exact identifier, title, and description from its standalone report.
+- Record the related use cases supported by the report.
+- Record relevant business rules only when the relationship is supported by source evidence.
+- Identify missing, incomplete, or unresolved mappings explicitly.
+- Do not infer one-to-one mappings unless supported by the source documents.
+- Assign an individual validation status and record the evidence and rationale.
+
+All 26 requirements remain proposed and pending review and university validation.
+
+STAFF-FR-07 and FA-FR-07 are legacy identifiers associated with deferred use cases. They are excluded from the defined requirement inventory and must not be treated as missing requirement descriptions.
 ---
 
 ## 5. Initial Validation Status
 
 No requirement is marked `Validated for analysis` at this stage.
 
-All directly located general requirements and the role-specific identifier ranges are assigned `Not yet assessed` as a temporary register status because individual validation has not been completed.
+All 42 defined requirements are assigned `Not yet assessed` as a temporary register status because individual validation has not been completed.
 
 Known issues are recorded below without claiming full validation:
 
@@ -197,7 +240,7 @@ Known issues are recorded below without claiming full validation:
 | NFR-04 | Not yet assessed | Required languages and accessibility targets are unresolved. |
 | NFR-05 | Not yet assessed | Source-maintenance and approval workflow are unresolved. |
 | NFR-06 | Not yet assessed | Numerical availability/performance/concurrency/support targets are not established. |
-| Role-specific FR ranges | Not yet assessed | Authoritative standalone descriptions have not yet been verified in the current repository. |
+| 26 defined role-specific FRs | Not yet assessed | Standalone proposed reports are available; individual requirement validation remains outstanding. |
 
 ---
 
@@ -221,7 +264,7 @@ The following dependencies are already documented in the inspected project analy
 14. Advisor authority to initiate or rerun eligibility evaluation.
 15. Student Affairs field-level edit and correction authority.
 16. Faculty Administrator authority over reference approval and publication.
-17. Authoritative descriptions for role-specific FR identifiers.
+17. Individual validation and university approval of the 26 defined role-specific Functional Requirements.
 
 ---
 
@@ -229,24 +272,27 @@ The following dependencies are already documented in the inspected project analy
 
 ### Reliably countable inventory
 
-| Category | Directly located requirements | Identifier ranges with unavailable descriptions | Total inventoried entries |
-|---|---|:---|---:|
+| Category | Defined requirements | Unavailable-description identifiers | Total defined requirements |
+|---|---:|---:|---:|
 | FR | 7 | 0 | 7 |
 | SR | 3 | 0 | 3 |
 | NFR | 6 | 0 | 6 |
-| Role-specific FR | 0 | 4 ranges representing 28 identifiers | 28 referenced identifiers |
-| **Total** | **16** | **28 referenced identifiers** | **44 requirement identifiers** |
+| Role-specific FR | 26 | 0 | 26 |
+| **Total** | **42** | **0** | **42** |
 
-Note: The 28 role-specific identifiers are currently summarized as four ranges for inventory counting purposes. This summary does not replace individual requirement records. Each identifier must have a separate register entry once its authoritative description is located, or be individually recorded as an unresolved traceability entry if its description remains unavailable.
+The 26 role-specific requirements are defined in the four standalone proposed reports. STAFF-FR-07 and FA-FR-07 are legacy identifiers associated with deferred use cases and are excluded from this count.
+
+Note: The 26 defined role-specific requirements are currently summarized by their identifier ranges for inventory counting purposes. This summary does not replace individual requirement records. Each requirement must have a separate register entry during individual validation, using its existing description and traceability evidence from the corresponding standalone report.
 
 ### Assessment status
 
-- Role-specific identifiers requiring authoritative-description verification: 28
-- Directly located requirements not yet assessed: 16
-- Requirements marked `Validated for analysis`: 0
-- Requirements with a formal validation outcome: 0
+- Defined role-specific requirements not yet assessed: 26.
+- General FR/SR/NFR requirements not yet assessed: 16.
+- Total defined requirements not yet assessed: 42.
+- Requirements marked `Validated for analysis`: 0.
+- Requirements with a formal validation outcome: 0.
 
-No completion percentage is reported because individual validation has not started. The availability of authoritative role-specific descriptions must be confirmed before their validation status and inventory completeness can be finalized.
+No completion percentage is reported because individual validation has not started. The standalone role-specific requirement descriptions are available. Their individual validation status and traceability completeness must be established through the next validation steps.
 
 ---
 
@@ -254,9 +300,9 @@ No completion percentage is reported because individual validation has not start
 
 Validation should proceed in the following controlled order:
 
-1. Verify the exact repository paths and latest available versions of all general and role-specific Functional Requirements Analysis reports.
-2. Complete the requirement inventory using authoritative descriptions and exact identifiers.
-3. Record unresolved descriptions and traceability gaps individually.
+1. Confirm the current versions and scope of the general and four role-specific Functional Requirements reports.
+2. Complete individual inventory entries for the 26 defined role-specific requirements, preserving their exact identifiers, titles, descriptions, and use-case mappings.
+3. Record any unresolved traceability gaps or missing validation evidence individually.
 4. Validate general FR-01 to FR-07 against `PRODUCT_REQUIREMENTS.md`, the system-level analysis, and related use cases.
 5. Validate supporting SR-01 to SR-03 and NFR-01 to NFR-06.
 6. Validate role-specific requirements in separate groups:

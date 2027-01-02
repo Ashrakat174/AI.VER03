@@ -406,6 +406,10 @@ The baseline consolidates evidence from:
 - `docs/analysis/STUDENT_AFFAIRS_STAFF_USE_CASE_ANALYSIS.md`
 - `docs/analysis/FACULTY_ADMINISTRATOR_USE_CASE_ANALYSIS.md`
 - `docs/analysis/SYSTEM_LEVEL_USE_CASE_ANALYSIS.md`
+- `docs/analysis/functional_requirements/STUDENT_FUNCTIONAL_REQUIREMENTS.md`
+- `docs/analysis/functional_requirements/ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md`
+- `docs/analysis/functional_requirements/STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md`
+- `docs/analysis/functional_requirements/FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md`
 
 ### 11.2 Established identifiers
 
@@ -423,10 +427,24 @@ The following identifiers are preserved from the role use-case analyses:
 - FA-UC-01 to FA-UC-07
 - STU-FR-01 to STU-FR-07
 - ADV-FR-01 to ADV-FR-07
-- STAFF-FR-01 to STAFF-FR-07
-- FA-FR-01 to FA-FR-07
+- STAFF-FR-01 to STAFF-FR-06
+- FA-FR-01 to FA-FR-06
 
-The role-specific FR identifiers are referenced as prior-analysis identifiers. Their full standalone descriptions are not independently stored in the inspected repository Markdown files. They are therefore not treated as independently verified repository requirements.
+The role-specific Functional Requirements are documented in four standalone proposed reports under `docs/analysis/functional_requirements/`:
+
+- `STUDENT_FUNCTIONAL_REQUIREMENTS.md` — STU-FR-01 to STU-FR-07.
+- `ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md` — ADV-FR-01 to ADV-FR-07.
+- `STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md` — STAFF-FR-01 to STAFF-FR-06.
+- `FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md` — FA-FR-01 to FA-FR-06.
+
+These reports remain proposed and pending review and university validation; they are not formally approved requirements. STAFF-FR-07 and FA-FR-07 are legacy identifiers associated with deferred use cases and have no current standalone definitions.
+
+The standalone role-specific Functional Requirements reports are:
+
+- `docs/analysis/functional_requirements/STUDENT_FUNCTIONAL_REQUIREMENTS.md`
+- `docs/analysis/functional_requirements/ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md`
+- `docs/analysis/functional_requirements/STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md`
+- `docs/analysis/functional_requirements/FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md`
 
 ### 11.3 Traceability limitations
 

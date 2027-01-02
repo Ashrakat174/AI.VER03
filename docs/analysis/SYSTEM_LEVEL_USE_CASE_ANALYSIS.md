@@ -16,6 +16,10 @@ Evidence inspected:
 - [ACADEMIC_ADVISOR_USE_CASE_ANALYSIS.md](ACADEMIC_ADVISOR_USE_CASE_ANALYSIS.md)
 - [STUDENT_AFFAIRS_STAFF_USE_CASE_ANALYSIS.md](STUDENT_AFFAIRS_STAFF_USE_CASE_ANALYSIS.md)
 - [FACULTY_ADMINISTRATOR_USE_CASE_ANALYSIS.md](FACULTY_ADMINISTRATOR_USE_CASE_ANALYSIS.md)
+- [STUDENT_FUNCTIONAL_REQUIREMENTS.md](functional_requirements/STUDENT_FUNCTIONAL_REQUIREMENTS.md)
+- [ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md](functional_requirements/ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md)
+- [STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md](functional_requirements/STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md)
+- [FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md](functional_requirements/FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md)
 
 ### Evidence labels
 
@@ -316,7 +320,16 @@ The final diagram must not imply:
 
 ## 7. Functional Requirement Traceability
 
-The repository establishes general FR/SR identifiers in `PRODUCT_REQUIREMENTS.md`. The role-specific STU-FR, ADV-FR, STAFF-FR, and FA-FR identifiers come from prior role analyses and are not independently stored as standalone requirement descriptions in the inspected repository Markdown files.
+The general FR/SR identifiers are established in `PRODUCT_REQUIREMENTS.md`.
+
+The role-specific Functional Requirements are documented in four standalone proposed reports under `docs/analysis/functional_requirements/`:
+
+- `STUDENT_FUNCTIONAL_REQUIREMENTS.md` — STU-FR-01 to STU-FR-07.
+- `ACADEMIC_ADVISOR_FUNCTIONAL_REQUIREMENTS.md` — ADV-FR-01 to ADV-FR-07.
+- `STUDENT_AFFAIRS_STAFF_FUNCTIONAL_REQUIREMENTS.md` — STAFF-FR-01 to STAFF-FR-06.
+- `FACULTY_ADMINISTRATOR_FUNCTIONAL_REQUIREMENTS.md` — FA-FR-01 to FA-FR-06.
+
+These reports are proposed analysis artifacts pending review and university validation, not formally approved requirements. STAFF-UC-07 and FA-UC-07 are deferred and have no corresponding standalone STAFF-FR-07 or FA-FR-07 definitions.
 
 The mappings below are system-level traceability and are not necessarily complete one-to-one mappings.
 
@@ -331,7 +344,7 @@ The mappings below are system-level traceability and are not necessarily complet
 | Data quality | SR-02 |
 | Auditability | SR-03 |
 
-The FR/SR identifiers above are established in `PRODUCT_REQUIREMENTS.md`. Role-specific FR identifiers are traceability references from prior role analyses and are not independently verified as repository requirements.
+The FR/SR identifiers above are established in `PRODUCT_REQUIREMENTS.md`. The role-specific Functional Requirements are documented in the standalone proposed reports listed above. Their descriptions are available for traceability and validation, but they remain pending review and university approval.
 
 ### Role use-case traceability
 
@@ -339,7 +352,8 @@ The FR/SR identifiers above are established in `PRODUCT_REQUIREMENTS.md`. Role-s
 - Advisor use cases: ADV-UC-01 to ADV-UC-07
 - Student Affairs use cases: STAFF-UC-01 to STAFF-UC-07
 - Faculty Administrator use cases: FA-UC-01 to FA-UC-07
-- Functional identifiers STU-FR-01 to STU-FR-07, ADV-FR-01 to ADV-FR-07, STAFF-FR-01 to STAFF-FR-07, and FA-FR-01 to FA-FR-07 come from prior analysis and are not independently stored in the inspected repository Markdown files.
+- Functional identifiers STU-FR-01 to STU-FR-07, ADV-FR-01 to ADV-FR-07, STAFF-FR-01 to STAFF-FR-06, and FA-FR-01 to FA-FR-06 are documented in the standalone proposed Functional Requirements reports.
+- STAFF-FR-07 and FA-FR-07 are legacy identifiers associated with deferred use cases and are not defined as current standalone functional requirements.
 
 The use-case IDs above are preserved from the role analyses. Their traceability is mapped at system level without claiming a complete one-to-one mapping to repository requirements.
 
