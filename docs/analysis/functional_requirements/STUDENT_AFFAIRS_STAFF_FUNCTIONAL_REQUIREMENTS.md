@@ -138,7 +138,7 @@ The system shall allow an authorized Student Affairs Staff member to retrieve an
 
 **Priority:** Essential MVP
 
-**Related Use Cases:** STAFF-UC-02, STAFF-UC-04, STAFF-UC-05
+**Related Use Cases:** STAFF-UC-02, STAFF-UC-04, STAFF-UC-05, STAFF-UC-06
 
 **Related Requirements:** STAFF-FR-01, FR-01, FR-07, SR-02, SR-03
 

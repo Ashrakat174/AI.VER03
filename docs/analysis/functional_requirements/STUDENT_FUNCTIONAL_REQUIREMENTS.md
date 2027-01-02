@@ -272,6 +272,7 @@ The system shall identify unresolved academic questions or student-record issues
 - STU-UC-08
 - STU-UC-03
 - STU-UC-07
+- STU-UC-04
 
 ## 5. Cross-Requirement Constraints
 

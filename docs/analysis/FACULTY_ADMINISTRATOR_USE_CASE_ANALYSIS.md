@@ -332,6 +332,7 @@ This use case does not authorize the Faculty Administrator to approve academic s
 - FA-FR-03
 - FR-05
 - SR-01
+- FA-FR-01
 - `USER_WORKFLOWS.md`, Faculty Administrator workflows
 - `OPEN_QUESTIONS.md`, program/cohort/bylaw applicability
 
@@ -443,6 +444,7 @@ Manage the lifecycle of approved academic regulations and bylaw documents.
 
 - FA-FR-04
 - SR-01
+- FA-FR-01
 - `USER_WORKFLOWS.md`, Faculty Administrator workflows
 - `OPEN_QUESTIONS.md`, Academic Source Questions
 
@@ -551,6 +553,7 @@ Maintain or route approved academic reference data used by Q&A and eligibility e
 - SR-01
 - SR-02
 - FR-05
+- FA-FR-01
 - `USER_WORKFLOWS.md`, Faculty Administrator workflows
 
 ### Preconditions
@@ -660,6 +663,7 @@ The Faculty Administrator coordinates the process but is not automatically the a
 - FA-FR-05
 - SR-01
 - SR-02
+- FA-FR-01
 
 ### Preconditions
 
@@ -887,11 +891,11 @@ Access authorized aggregate operational information for faculty-level oversight.
 | Use case | Related requirements |
 |---|---|
 | FA-UC-01 | FA-FR-01; FR-07; SR-02; SR-03 |
-| FA-UC-02 | FA-FR-02; FR-07 |
-| FA-UC-03 | FA-FR-03; FR-05; SR-01 |
-| FA-UC-04 | FA-FR-04; SR-01 |
-| FA-UC-05 | FA-FR-05; FR-05; SR-01; SR-02 |
-| FA-UC-06 | FA-FR-06; FA-FR-04; FA-FR-05; SR-01; SR-02 |
+| FA-UC-02 | FA-FR-02; FA-FR-01; FR-07 |
+| FA-UC-03 | FA-FR-03; FA-FR-01; FR-05; SR-01 |
+| FA-UC-04 | FA-FR-04; FA-FR-01; SR-01 |
+| FA-UC-05 | FA-FR-05; FA-FR-01; FR-05; SR-01; SR-02 |
+| FA-UC-06 | FA-FR-06; FA-FR-01; FA-FR-04; FA-FR-05; SR-01; SR-02 |
 | FA-UC-07 | FA-FR-07; SR-03 |
 
 FA-FR-01 to FA-FR-07 are prior-analysis identifiers. Their full descriptions are not independently stored in the inspected repository Markdown files. The matrix therefore uses the prior-analysis identifiers without claiming independent repository verification.
